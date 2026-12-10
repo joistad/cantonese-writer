@@ -318,7 +318,7 @@ const AnkiExport = (function () {
 
     for (const filename of staticMediaFiles) {
       try {
-        const response = await fetch(`https://krmanik.github.io/Anki-xiehanzi/img/${filename}`);
+        const response = await fetch(`media/${filename}`);
         if (response.ok) {
           const blob = await response.blob();
           mediaManifest[mediaIndex.toString()] = filename;

@@ -10,7 +10,8 @@ const CantoneseDict = (function () {
   let isLoading = false;
   let loadPromise = null;
 
-  const CEDICT_ZIP_URL = 'https://krmanik.github.io/Anki-xiehanzi/data/cedict_ts.zip';
+  // Bundled copy of CC-CEDICT. Upstream (Anki-xiehanzi) removed this file from its site in Nov 2026.
+  const CEDICT_ZIP_URL = 'data/cedict_ts.zip';
 
   /**
    * Parse a CEDICT line into an entry object
