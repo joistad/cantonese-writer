@@ -38,13 +38,11 @@ The meanings come from CC-CEDICT, a free Chinese–English dictionary. If a word
 
 The table has **Export CSV** too, if you want the word list as a spreadsheet.
 
-## A few choices, all optional
+## Optional choices
 
 **What the card asks you.** Under "Flashcard Layout", tick what the front of the card shows: the character, the Jyutping, the English meaning, or a mix. Many people tick only the English meaning, so the card asks them to write the word from its meaning. The back always shows everything. Leave "Include writing cards" ticked to get the writing practice. Click **+ Add type** if you want a second card per word that asks something else.
 
 **Spoken audio.** Open "Cantonese Audio", tick "Include audio in generated cards", and paste a [Google Cloud speech key](https://console.cloud.google.com/apis/library/texttospeech.googleapis.com) (turn on the Text-to-Speech API first). The voice is `yue-HK-Standard-A`, a Hong Kong Cantonese voice. Google's free allowance covers small decks easily. The key stays saved in your browser. Audio for a long list is slower, because each word is spoken one at a time.
-
-**Light or dark.** The page follows your computer's setting. The sun and moon button in the corner switches it.
 
 ## Characters only Cantonese uses
 
